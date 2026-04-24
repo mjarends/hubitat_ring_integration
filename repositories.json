@@ -1,0 +1,13 @@
+{
+	"author": "Mitch Arends",
+	"gitHubUrl": "https://github.com/mjarends",
+	"packages": [
+		{
+			"name": "Hubitat Ring Integration (Unofficial) [mjarends]",
+			"category": "Integrations",
+			"location": "https://raw.githubusercontent.com/mjarends/hubitat_ring_integration/refs/heads/feature/add-kidde-smoke-alarm-support/packageManifest.json",
+			"description": "Hubitat Ring Integration (Unofficial)"
+		}
+	]
+	
+}
