@@ -1008,7 +1008,7 @@ List apiRequestDevices() {
 
       // @note Intenionally leaving out "beams" because they are handled by the beams bridge device
       retval = []
-      for (final String key in ['authorized_doorbots', 'base_stations', 'beams_bridges', 'chimes', 'doorbots', 'stickup_cams']) {
+      for (final String key in ['authorized_doorbots', 'base_stations', 'beams_bridges', 'chimes', 'doorbots', 'stickup_cams', 'other']) {
         retval += body[key]
       }
     }
@@ -1796,4 +1796,5 @@ String getRingDeviceId(String id) {
   "stickup_cam_v3": [name: "Ring Stick Up Cam (1st gen)", driver: "Ring Virtual Camera"],
   "stickup_cam_v4": [name: "Ring Spotlight Cam Battery/Solar", driver: "Ring Virtual Light"],
   "stickup_cam": [name: "Ring Stick Up Cam (1st gen)", driver: "Ring Virtual Camera"],
+  "sensor_bluejay_wsc": [name: "Kidde Smoke/CO Alarm", driver: "Ring Virtual Smoke Alarm"]
 ].asImmutable()
