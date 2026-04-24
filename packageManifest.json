@@ -11,8 +11,8 @@
       "id": "981fa0e5-b7c7-4459-a9ba-7ccdc51faa55",
       "name": "Unofficial Ring Connect",
       "namespace": "ring-hubitat-codahq",
-      "location": "https://raw.githubusercontent.com/HubitatCommunity/hubitat_ring_integration/v0.5.9/src/apps/unofficial-ring-connect.groovy",
-      "betaLocation": "https://raw.githubusercontent.com/HubitatCommunity/hubitat_ring_integration/develop/src/apps/unofficial-ring-connect.groovy",
+      "location": "https://raw.githubusercontent.com/mjarends/hubitat_ring_integration/refs/heads/master/src/apps/unofficial-ring-connect.groovy",
+      "betaLocation": "https://raw.githubusercontent.com/mjarends/hubitat_ring_integration/refs/heads/master/src/apps/unofficial-ring-connect.groovy",
       "required": true,
       "oauth": true
     }
